@@ -2,6 +2,8 @@
 
 <p align="center"><img src="./assets/term/hero.svg" width="100%" alt="Terminal: Carlos Pinto, CTO who still ships code. CTO at Voomverse, Fractional CTO at Apivo, Madrid. Founding CTO at Neurona (acquired), Google ML and Responsible AI, NASA, Amazon. Building Nomos, governance for autonomous agents." /></p>
 
+<p align="center"><a href="https://xcoder-es.github.io"><img src="https://img.shields.io/badge/%E2%96%B6%20open%20the%20interactive%20terminal-00FF9C?style=for-the-badge&logoColor=0D1117&labelColor=0D1117&color=00FF9C" alt="Open the interactive terminal" /></a></p>
+
 <p align="center">
   <a href="https://www.linkedin.com/in/carlosalfredopinto"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FF9C" alt="LinkedIn" /></a>
   <a href="mailto:capintobe@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF9C" alt="Email" /></a>
@@ -31,7 +33,7 @@ carlos:
 ### `> git log --stat`
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=xcoder-es&amp;role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR&amp;theme=dark&amp;bg_color=0D1117&amp;title_color=00FF9C&amp;text_color=C9D1D9&amp;icon_color=FFB000&amp;border_color=30363D&amp;ring_color=00FF9C&amp;border_radius=10&amp;cache_seconds=1800&amp;show_icons=true&amp;show=reviews,prs_merged&amp;line_height=25&amp;card_width=440&amp;custom_title=%24%20git%20stats" height="190" alt="Live GitHub stats" />
+  <img src="https://github-stats-extended.vercel.app/api?username=xcoder-es&amp;role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR&amp;theme=dark&amp;bg_color=0D1117&amp;title_color=00FF9C&amp;text_color=C9D1D9&amp;icon_color=FFB000&amp;border_color=30363D&amp;ring_color=00FF9C&amp;border_radius=10&amp;cache_seconds=1800&amp;show_icons=true&amp;show=reviews,prs_merged&amp;hide_rank=true&amp;line_height=25&amp;card_width=440&amp;custom_title=%24%20git%20stats" height="190" alt="Live GitHub stats" />
   <img src="https://streak-stats.demolab.com?user=xcoder-es&amp;border_radius=10&amp;background=0D1117&amp;border=30363D&amp;stroke=30363D&amp;ring=00FF9C&amp;fire=FFB000&amp;currStreakNum=00FF9C&amp;sideNums=C9D1D9&amp;currStreakLabel=00FF9C&amp;sideLabels=FFB000&amp;dates=6E7681" height="190" alt="Live contribution streak" />
 </p>
 <p align="center">
