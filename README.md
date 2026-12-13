@@ -1,128 +1,73 @@
-<!-- Assets: assets/profile/. Live stats: github-stats-extended + streak-stats (cached ~30 min). Snake: .github/workflows/snake.yml → 'output' branch, every 6h. -->
+<!-- Terminal theme: #0D1117 bg · #00FF9C green · #FFB000 amber. Hero: assets/term/hero.svg. Snake: .github/workflows/snake.yml -->
+
+<p align="center"><img src="./assets/term/hero.svg" width="100%" alt="Terminal: Carlos Pinto, CTO who still ships code. CTO at Voomverse, Fractional CTO at Apivo, Madrid. Founding CTO at Neurona (acquired), Google ML and Responsible AI, NASA, Amazon. Building Nomos, governance for autonomous agents." /></p>
 
 <p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/profile/hero-mobile.svg" />
-    <img src="./assets/profile/hero.svg" width="100%" alt="Carlos Pinto. CTO by role. Builder by default." />
-  </picture>
+  <a href="https://www.linkedin.com/in/carlosalfredopinto"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00FF9C" alt="LinkedIn" /></a>
+  <a href="mailto:capintobe@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00FF9C" alt="Email" /></a>
+  <a href="https://github.com/Nomos-N4s/nomos"><img src="https://img.shields.io/github/stars/Nomos-N4s/nomos?style=for-the-badge&label=nomos&logo=github&logoColor=00FF9C&color=0D1117&labelColor=0D1117" alt="Nomos stars" /></a>
+  <img src="https://komarev.com/ghpvc/?username=xcoder-es&style=for-the-badge&color=0D1117&label=visitors" alt="Visitors" />
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/carlosalfredopinto"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:capintobe@gmail.com"><img src="https://img.shields.io/badge/Email-42682F?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Nomos-N4s/nomos"><img src="https://img.shields.io/github/stars/Nomos-N4s/nomos?style=flat-square&label=Nomos&logo=github&color=63518B" alt="Nomos stars" /></a>
-  <img src="https://komarev.com/ghpvc/?username=xcoder-es&style=flat-square&color=42682F&label=profile+views" alt="Profile views" />
-</p>
+```yaml
+carlos:
+  role:     CTO · AI platform architect
+  belief:   "Autonomous AI needs constitutions, not just guardrails."
+  habit:    still writes the code he asks teams to ship
+  shipped:  [Amazon, Google, NASA, Hitachi Vantara, Neurona → acquired]
+  scale:    100M+ users · 7,000-person AI rollout · 15+ years
+  building: [Nomos, FirstLook, Apivo]
+```
 
-**CTO who still opens the editor.** 15+ years building AI platforms, SaaS and cloud-native systems — Amazon, Google, NASA, Hitachi Vantara, and a founding-CTO exit. Now **CTO at Voomverse** and **Fractional CTO at Apivo**. Madrid.
-
-## ⚡ Live on GitHub
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=xcoder-es&amp;role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR&amp;border_radius=16&amp;card_width=495&amp;cache_seconds=1800&amp;theme=dark_github&amp;bg_color=121917&amp;title_color=C6EF95&amp;text_color=F0F0E8&amp;icon_color=CCBCEF&amp;border_color=354139&amp;ring_color=C6EF95&amp;show_icons=true&amp;show=reviews,prs_merged&amp;hide_rank=false&amp;line_height=25&amp;custom_title=GitHub%20activity" />
-    <img src="https://github-stats-extended.vercel.app/api?username=xcoder-es&amp;role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR&amp;border_radius=16&amp;card_width=495&amp;cache_seconds=1800&amp;theme=light_github&amp;bg_color=F5F3EE&amp;title_color=42682F&amp;text_color=202824&amp;icon_color=63518B&amp;border_color=D3D6CC&amp;ring_color=42682F&amp;show_icons=true&amp;show=reviews,prs_merged&amp;hide_rank=false&amp;line_height=25&amp;custom_title=GitHub%20activity" width="49%" alt="Live GitHub activity stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=xcoder-es&amp;border_radius=16&amp;date_format=M%20j%5B%2C%20Y%5D&amp;background=121917&amp;border=354139&amp;stroke=354139&amp;ring=C6EF95&amp;fire=C6EF95&amp;currStreakNum=F0F0E8&amp;sideNums=F0F0E8&amp;currStreakLabel=C6EF95&amp;sideLabels=CCBCEF&amp;dates=8A968E" />
-    <img src="https://streak-stats.demolab.com?user=xcoder-es&amp;border_radius=16&amp;date_format=M%20j%5B%2C%20Y%5D&amp;background=F5F3EE&amp;border=D3D6CC&amp;stroke=D3D6CC&amp;ring=42682F&amp;fire=42682F&amp;currStreakNum=202824&amp;sideNums=202824&amp;currStreakLabel=42682F&amp;sideLabels=63518B&amp;dates=6B746E" width="49%" alt="Live contribution streak" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=xcoder-es&amp;role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR&amp;border_radius=16&amp;card_width=495&amp;cache_seconds=1800&amp;theme=dark_github&amp;bg_color=121917&amp;title_color=C6EF95&amp;text_color=F0F0E8&amp;icon_color=CCBCEF&amp;border_color=354139&amp;ring_color=C6EF95&amp;layout=donut-vertical&amp;langs_count=6&amp;card_width=300&amp;custom_title=Languages" />
-    <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=xcoder-es&amp;role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR&amp;border_radius=16&amp;card_width=495&amp;cache_seconds=1800&amp;theme=light_github&amp;bg_color=F5F3EE&amp;title_color=42682F&amp;text_color=202824&amp;icon_color=63518B&amp;border_color=D3D6CC&amp;ring_color=42682F&amp;layout=donut-vertical&amp;langs_count=6&amp;card_width=300&amp;custom_title=Languages" width="32%" alt="Top languages" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/pin/?username=Nomos-N4s&amp;repo=nomos&amp;theme=dark_github&amp;bg_color=121917&amp;title_color=C6EF95&amp;text_color=F0F0E8&amp;icon_color=CCBCEF&amp;border_color=354139&amp;ring_color=C6EF95&amp;border_radius=16&amp;show_owner=true" />
-    <img src="https://github-stats-extended.vercel.app/api/pin/?username=Nomos-N4s&amp;repo=nomos&amp;theme=light_github&amp;bg_color=F5F3EE&amp;title_color=42682F&amp;text_color=202824&amp;icon_color=63518B&amp;border_color=D3D6CC&amp;ring_color=42682F&amp;border_radius=16&amp;show_owner=true" width="66%" alt="Nomos repository" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xcoder-es/xcoder-es/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/xcoder-es/xcoder-es/output/snake.svg" width="100%" alt="Contribution graph eaten by a snake" />
-  </picture>
-</p>
-
-<sub>Updates automatically. Much of my day-to-day lives in private company repos, so public numbers are the tip of the iceberg.</sub>
-
-## 🛠 On my desk
-
-<p align="center">
-  <a href="mailto:capintobe@gmail.com?subject=Let%27s%20talk%20FirstLook">
-    <picture>
-      <source media="(max-width: 600px)" srcset="./assets/profile/firstlook-mobile.svg" />
-      <img src="./assets/profile/firstlook.svg" width="100%" alt="FirstLook — CTO at Voomverse, S.L." />
-    </picture>
-  </a>
-</p>
-<p align="center">
-  <a href="https://github.com/Nomos-N4s/nomos"><img src="./assets/profile/nomos.svg" width="49%" alt="Nomos — open-source AI governance" /></a>
-  <a href="mailto:capintobe@gmail.com?subject=Let%27s%20talk%20Apivo"><img src="./assets/profile/apivo.svg" width="49%" alt="Apivo — Fractional CTO" /></a>
-</p>
+### `> ls ./building`
 
 | | |
 | --- | --- |
-| **FirstLook** · Voomverse | Product architecture & platform: Astro + React (Quiet Lens design system), NestJS, PostgreSQL, OpenFGA, AWS IaC, signed releases. |
-| **Apivo** · Fractional CTO | Independent services that launch alone and connect into one ecosystem. |
-| **[Nomos](https://github.com/Nomos-N4s/nomos)** · Open source | Governance for autonomous agents — Python reference implementation + Lean 4 protocol proofs. [Docs](https://nomos-n4s.github.io/nomos/) |
+| 🛡️ **[Nomos](https://github.com/Nomos-N4s/nomos)** `open source` | Governance for autonomous agents: a Neural Parliament, Ulysses Contracts and an Identity Layer. Python reference implementation, protocol models proven in **Lean 4**. [docs ↗](https://nomos-n4s.github.io/nomos/) |
+| 🔭 **FirstLook** `Voomverse · CTO` | Product + platform from zero: Astro/React design system, NestJS, Postgres, OpenFGA auth, AWS IaC, signed releases. |
+| 🧩 **Apivo** `Fractional CTO` | Services that launch on their own and snap into one ecosystem. |
+| 🤖 **[infinitary-apps](https://github.com/xcoder-es/infinitary-apps)** `side project` | Your own AI studio with a crew of agents. Desktop app + iPhone/iPad companion. |
 
-## 🧰 Toolbox
+### `> git log --stat`
 
 <p align="center">
-  <img src="./assets/profile/tool-python.svg" width="72" alt="Python" />
-  <img src="./assets/profile/tool-typescript.svg" width="72" alt="TypeScript" />
-  <img src="./assets/profile/tool-rust.svg" width="72" alt="Rust" />
-  <img src="./assets/profile/tool-go.svg" width="72" alt="Go" />
-  <img src="./assets/profile/tool-lean.svg" width="72" alt="Lean 4" />
-  <img src="./assets/profile/tool-react.svg" width="72" alt="React" />
-  <img src="./assets/profile/tool-postgres.svg" width="72" alt="PostgreSQL" />
-  <img src="./assets/profile/tool-aws.svg" width="72" alt="AWS" />
+  <img src="https://github-stats-extended.vercel.app/api?username=xcoder-es&amp;role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR&amp;theme=dark&amp;bg_color=0D1117&amp;title_color=00FF9C&amp;text_color=C9D1D9&amp;icon_color=FFB000&amp;border_color=30363D&amp;ring_color=00FF9C&amp;border_radius=10&amp;cache_seconds=1800&amp;show_icons=true&amp;show=reviews,prs_merged&amp;line_height=25&amp;card_width=440&amp;custom_title=%24%20git%20stats" height="190" alt="Live GitHub stats" />
+  <img src="https://streak-stats.demolab.com?user=xcoder-es&amp;border_radius=10&amp;background=0D1117&amp;border=30363D&amp;stroke=30363D&amp;ring=00FF9C&amp;fire=FFB000&amp;currStreakNum=00FF9C&amp;sideNums=C9D1D9&amp;currStreakLabel=00FF9C&amp;sideLabels=FFB000&amp;dates=6E7681" height="190" alt="Live contribution streak" />
 </p>
+<p align="center">
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=xcoder-es&amp;role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR&amp;theme=dark&amp;bg_color=0D1117&amp;title_color=00FF9C&amp;text_color=C9D1D9&amp;icon_color=FFB000&amp;border_color=30363D&amp;ring_color=00FF9C&amp;border_radius=10&amp;cache_seconds=1800&amp;layout=compact&amp;langs_count=8&amp;card_width=440&amp;custom_title=%24%20cloc%20--by-lang" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/xcoder-es/xcoder-es/output/snake-dark.svg" width="100%" alt="Contribution graph eaten by a snake" />
+</p>
+<p align="center"><sub><code>// live · most of my work runs in private company repos</code></sub></p>
 
-<p align="center"><sub>PyTorch · Azure OpenAI · RAG & agents · Temporal · Kubernetes · NestJS · Astro · OpenFGA · Entra ID · Neo4j · BigQuery</sub></p>
+### `> cat stack.txt`
+
+```text
+lang     Python · TypeScript · Rust · Go · Lean 4 · SQL
+ai       PyTorch · Azure OpenAI · RAG · agents · evals & guardrails · MLOps
+infra    AWS · Azure · GCP · Kubernetes · Docker · Temporal · GitHub Actions
+product  React · Astro · Node · NestJS · PostgreSQL · Neo4j · BigQuery
+trust    OpenFGA · Entra ID · responsible-AI governance · regulated fintech
+```
 
 <details>
-<summary><b>📜 Career</b></summary>
+<summary><code>> history | grep career</code></summary>
 
-| When | Role | Where |
-| --- | --- | --- |
-| 2026 – now | CTO | Voomverse, S.L. |
-| 2026 – now | Fractional CTO | Apivo |
-| 2022 – 2026 | Senior AI Architect · Solutions Architect | Datacom / Datapay |
-| 2019 – 2021 | Founding CTO (acquired) | Neurona Technologies |
-| 2017 – 2019 | Senior Lead, Service Engineering | Hitachi Vantara |
-| 2012 – 2016 | Senior Staff SWE · ML, RecSys, Responsible AI, GCP | Google |
-| 2013 | Database Engineer | NASA |
-| 2010 – 2012 | Principal SDE → Senior SDM | Amazon |
+```text
+2026–now   CTO                                   Voomverse, S.L.
+2026–now   Fractional CTO                        Apivo
+2022–2026  Senior AI Architect                   Datacom / Datapay   # AI rollout to 7,000 people; RAG assistant → +27% ARR
+2019–2021  Founding CTO                          Neurona             # acquired, eight figures
+2017–2019  Senior Lead, Service Engineering      Hitachi Vantara
+2012–2016  Senior Staff SWE                      Google              # ML, RecSys, Responsible AI, GCP · 100M+ users
+2013       Database Engineer                     NASA
+2010–2012  Principal SDE → Senior SDM            Amazon              # ML & speech, tech behind Alexa
 
-- Led AI adoption across a 7,000-person tech org (Datacom).
-- Shipped ML & Responsible AI at Google for 100M+ users.
-- Took Neurona to an eight-figure acquisition.
-- Production RAG payroll assistant that supported 27% ARR growth.
-
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/nomos-header-mobile.svg" />
-    <img src="./assets/nomos-header.svg" width="100%" alt="Animated career timeline" />
-  </picture>
-</p>
-
-<sub>Azure Solutions Architect Expert · NVIDIA Inception · AI2030 Global Fellow</sub>
+certs: Azure Solutions Architect Expert · NVIDIA Inception · AI2030 Global Fellow
+```
 </details>
 
-## 👋 Say hello
-
-<p align="center">
-  <a href="mailto:capintobe@gmail.com">
-    <picture>
-      <source media="(max-width: 600px)" srcset="./assets/profile/hello-mobile.svg" />
-      <img src="./assets/profile/hello.svg" width="100%" alt="Have a good problem? Email Carlos." />
-    </picture>
-  </a>
-</p>
-
-<p align="center"><samp>Strong opinions. Loosely coupled.</samp></p>
+<p align="center"><code>$ echo "Have a hard problem? → capintobe@gmail.com"</code><br/><sub>open to collaborations & good conversations · not looking for a new role</sub></p>
+<p align="center"><code>strong opinions. loosely coupled.</code></p>
