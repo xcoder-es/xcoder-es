@@ -26,6 +26,7 @@ carlos:
 | | |
 | --- | --- |
 | 🛡️ **[Nomos](https://github.com/Nomos-N4s/nomos)** `open source` | Governance for autonomous agents: a Neural Parliament, Ulysses Contracts and an Identity Layer. Python reference implementation, protocol models proven in **Lean 4**. [docs ↗](https://nomos-n4s.github.io/nomos/) |
+| 🌐 **Voomverse** `CTO` | One ecosystem, built under my lead: **Voom Platform · Voom Hub · Voom Shop · Voom ERP · Voom Registry · FirstLook**. |
 | 🔭 **FirstLook** `Voomverse · CTO` | Product + platform from zero: Astro/React design system, NestJS, Postgres, OpenFGA auth, AWS IaC, signed releases. |
 | 🧩 **Apivo** `Fractional CTO` | Services that launch on their own and snap into one ecosystem. |
 | 🤖 **[infinitary-apps](https://github.com/xcoder-es/infinitary-apps)** `side project` | Your own AI studio with a crew of agents. Desktop app + iPhone/iPad companion. |
