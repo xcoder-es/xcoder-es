@@ -74,3 +74,4 @@ certs: Azure Solutions Architect Expert · NVIDIA Inception · AI2030 Global Fel
 
 <p align="center"><code>$ echo "Have a hard problem? → capintobe@gmail.com"</code><br/><sub>open to collaborations & good conversations · not looking for a new role</sub></p>
 <p align="center"><code>strong opinions. loosely coupled.</code></p>
+<p align="center"><sub><code>$ fortune → Why do programmers prefer dark mode? Because light attracts bugs.</code></sub></p>
